@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signup Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">Signup Form</h1>
+
+        <div class="form-card">
+            <label>Email</label>
+            <input type="text" id="email" placeholder="Example@email.com" onkeyup="validateEmail()">
+            <p id="emailError" class="error">Make sure email is more than 3 characters and has @ and .</p>
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Your Password" onkeyup="validatePassword()">
+            <p id="passError" class="error">Make sure password is more than 8 characters.</p>
+
+            <p id="success" class="success">All good to go!</p>
+
+            <button onclick="handleSubmit()">Submit</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
